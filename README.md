@@ -1,6 +1,6 @@
 # Looped transformers and "thinking" LLMs for natural-language reasoning
 
-NLP coursework, Vilnius Tech (Sabuhi Aghayev, December 2026).
+NLP coursework, Vilnius Tech (Sabuhi Aghayev, group DIPfu-24/2, December 2026).
 
 **Question.** Harder questions need more reasoning steps. Can a language model take those steps, either by
 **looping** its layers (a looped transformer) or by **writing its reasoning out** (a "thinking" LLM)?
@@ -12,7 +12,7 @@ NLP coursework, Vilnius Tech (Sabuhi Aghayev, December 2026).
 | Paper | **K-Loop**: stable, adaptive looped LLMs (my preprint) | — | [Zenodo 10.5281/zenodo.24987797](https://doi.org/10.5281/zenodo.24987797), code: [stephens0n-0x/k-loop](https://github.com/stephens0n-0x/k-loop) |
 | Pilot | First experiments on synthetic puzzles (ListOps, nested functions) | `pilot/` | `looped-vs-standard-transformer-listops`, `qwen3-direct-vs-reasoning-nested-functions` |
 
-Full numbers: [`RESULTS.md`](RESULTS.md).
+Report: [`REPORT.pdf`](REPORT.pdf) ([markdown](REPORT.md)) · full numbers: [`RESULTS.md`](RESULTS.md) · [`MODEL_CARD.md`](MODEL_CARD.md) · [`CONTRIBUTION_LOG.md`](CONTRIBUTION_LOG.md).
 
 ## The task (ProntoQA-style, `prontoqa_gen.py`)
 
