@@ -1,0 +1,247 @@
+{
+ "results": {
+  "Qwen3-0.6B/direct": {
+   "by_group": {
+    "1": {
+     "acc": 0.333,
+     "tokens": 3,
+     "unfinished": 0,
+     "n": 12
+    },
+    "2": {
+     "acc": 0.167,
+     "tokens": 2,
+     "unfinished": 0,
+     "n": 12
+    },
+    "3": {
+     "acc": 0.25,
+     "tokens": 2,
+     "unfinished": 0,
+     "n": 12
+    },
+    "4": {
+     "acc": 0.333,
+     "tokens": 4,
+     "unfinished": 0,
+     "n": 12
+    },
+    "6": {
+     "acc": 0.417,
+     "tokens": 4,
+     "unfinished": 0,
+     "n": 12
+    },
+    "8": {
+     "acc": 0.25,
+     "tokens": 3,
+     "unfinished": 0,
+     "n": 12
+    },
+    "gsm8k": {
+     "acc": 0.083,
+     "tokens": 4,
+     "unfinished": 0,
+     "n": 60
+    }
+   }
+  },
+  "Qwen3-0.6B/reasoning": {
+   "by_group": {
+    "1": {
+     "acc": 0.917,
+     "tokens": 815,
+     "unfinished": 0.08,
+     "n": 12
+    },
+    "2": {
+     "acc": 0.917,
+     "tokens": 464,
+     "unfinished": 0,
+     "n": 12
+    },
+    "3": {
+     "acc": 1.0,
+     "tokens": 433,
+     "unfinished": 0,
+     "n": 12
+    },
+    "4": {
+     "acc": 0.917,
+     "tokens": 894,
+     "unfinished": 0.08,
+     "n": 12
+    },
+    "6": {
+     "acc": 0.917,
+     "tokens": 613,
+     "unfinished": 0,
+     "n": 12
+    },
+    "8": {
+     "acc": 0.917,
+     "tokens": 618,
+     "unfinished": 0,
+     "n": 12
+    },
+    "gsm8k": {
+     "acc": 0.717,
+     "tokens": 1106,
+     "unfinished": 0.17,
+     "n": 60
+    }
+   }
+  },
+  "Qwen3-1.7B/direct": {
+   "by_group": {
+    "1": {
+     "acc": 0.917,
+     "tokens": 2,
+     "unfinished": 0,
+     "n": 12
+    },
+    "2": {
+     "acc": 0.5,
+     "tokens": 2,
+     "unfinished": 0,
+     "n": 12
+    },
+    "3": {
+     "acc": 0.667,
+     "tokens": 2,
+     "unfinished": 0,
+     "n": 12
+    },
+    "4": {
+     "acc": 0.417,
+     "tokens": 2,
+     "unfinished": 0,
+     "n": 12
+    },
+    "6": {
+     "acc": 0.833,
+     "tokens": 2,
+     "unfinished": 0,
+     "n": 12
+    },
+    "8": {
+     "acc": 0.333,
+     "tokens": 2,
+     "unfinished": 0,
+     "n": 12
+    },
+    "gsm8k": {
+     "acc": 0.133,
+     "tokens": 4,
+     "unfinished": 0,
+     "n": 60
+    }
+   }
+  },
+  "Qwen3-1.7B/reasoning": {
+   "by_group": {
+    "1": {
+     "acc": 1,
+     "tokens": 712,
+     "unfinished": 0,
+     "n": 12
+    },
+    "2": {
+     "acc": 1,
+     "tokens": 816,
+     "unfinished": 0,
+     "n": 12
+    },
+    "3": {
+     "acc": 1,
+     "tokens": 796,
+     "unfinished": 0,
+     "n": 12
+    },
+    "4": {
+     "acc": 0.833,
+     "tokens": 1170,
+     "unfinished": 0.08,
+     "n": 12
+    },
+    "6": {
+     "acc": 1,
+     "tokens": 828,
+     "unfinished": 0,
+     "n": 12
+    },
+    "8": {
+     "acc": 1,
+     "tokens": 997,
+     "unfinished": 0,
+     "n": 12
+    },
+    "gsm8k": {
+     "acc": 0.9,
+     "tokens": 1129,
+     "unfinished": 0.07,
+     "n": 60
+    }
+   }
+  }
+ },
+ "examples": {
+  "Qwen3-0.6B/direct": {
+   "prontoqa_3hops": {
+    "question": "Sam is a jompus. Every gorpus is red. Every jompus is a gorpus. Every fompus is a lorpus. Every lorpus is small. Every gorpus is a yumpus. Every zumpus is red. Every tumpus is sad. Every yumpus is not small. True or false: Sam is small.",
+    "gold": "false",
+    "pred": "true",
+    "output": "Answer: True"
+   },
+   "gsm8k": {
+    "question": "John is raising money for a school trip. He has applied for help from the school, which has decided to cover half the cost of the trip. How much money is John missing if he has $50 and the trip costs $300?",
+    "gold": "100",
+    "pred": "250",
+    "output": "Answer: 250"
+   }
+  },
+  "Qwen3-0.6B/reasoning": {
+   "prontoqa_3hops": {
+    "question": "Sam is a jompus. Every gorpus is red. Every jompus is a gorpus. Every fompus is a lorpus. Every lorpus is small. Every gorpus is a yumpus. Every zumpus is red. Every tumpus is sad. Every yumpus is not small. True or false: Sam is small.",
+    "gold": "false",
+    "pred": "false",
+    "output": "... Sam is a yumpus and every yumpus is not small, Sam must not be small. ... Sam -> jompus -> gorpus -> yumpus. Then, every yumpus is not small. Therefore, Sam is not small. Answer: False"
+   },
+   "gsm8k": {
+    "question": "John is raising money for a school trip. He has applied for help from the school, which has decided to cover half the cost of the trip. How much money is John missing if he has $50 and the trip costs $300?",
+    "gold": "100",
+    "pred": "150",
+    "output": ""
+   }
+  },
+  "Qwen3-1.7B/direct": {
+   "prontoqa_3hops": {
+    "question": "Sam is a jompus. Every gorpus is red. Every jompus is a gorpus. Every fompus is a lorpus. Every lorpus is small. Every gorpus is a yumpus. Every zumpus is red. Every tumpus is sad. Every yumpus is not small. True or false: Sam is small.",
+    "gold": "false",
+    "pred": "false",
+    "output": "Answer: False"
+   },
+   "gsm8k": {
+    "question": "John is raising money for a school trip. He has applied for help from the school, which has decided to cover half the cost of the trip. How much money is John missing if he has $50 and the trip costs $300?",
+    "gold": "100",
+    "pred": "200",
+    "output": "Answer: 200"
+   }
+  },
+  "Qwen3-1.7B/reasoning": {
+   "prontoqa_3hops": {
+    "question": "Sam is a jompus. Every gorpus is red. Every jompus is a gorpus. Every fompus is a lorpus. Every lorpus is small. Every gorpus is a yumpus. Every zumpus is red. Every tumpus is sad. Every yumpus is not small. True or false: Sam is small.",
+    "gold": "false",
+    "pred": "false",
+    "output": "Sam is a jompus, which means he is a gorpus. Every gorpus is a yumpus. Every yumpus is not small. Since Sam is a yumpus, he is not small. Answer: False"
+   },
+   "gsm8k": {
+    "question": "John is raising money for a school trip. He has applied for help from the school, which has decided to cover half the cost of the trip. How much money is John missing if he has $50 and the trip costs $300?",
+    "gold": "100",
+    "pred": "100",
+    "output": "... the school is covering half of the cost, so John's share is half. Therefore, he needs to raise $150. He has $50, so he's missing $100."
+   }
+  }
+ },
+ "note": "Transcribed from the Kaggle interactive run of qwen3-thinking-on-off-nlp-reasoning (2026-12-14); 12 ProntoQA questions per hop count, 60 GSM8K test problems."
+}
