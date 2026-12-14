@@ -1,0 +1,207 @@
+{
+ "results": {
+  "Qwen3-0.6B/direct": {
+   "by_depth": {
+    "1": {
+     "acc": 0.85,
+     "tokens": 2,
+     "unfinished": 0
+    },
+    "2": {
+     "acc": 0.05,
+     "tokens": 3,
+     "unfinished": 0
+    },
+    "3": {
+     "acc": 0,
+     "tokens": 3,
+     "unfinished": 0
+    },
+    "4": {
+     "acc": 0,
+     "tokens": 3,
+     "unfinished": 0
+    },
+    "5": {
+     "acc": 0.05,
+     "tokens": 3,
+     "unfinished": 0
+    },
+    "6": {
+     "acc": 0,
+     "tokens": 3,
+     "unfinished": 0
+    }
+   },
+   "overall": 0.158
+  },
+  "Qwen3-0.6B/reasoning": {
+   "by_depth": {
+    "1": {
+     "acc": 1,
+     "tokens": 494,
+     "unfinished": 0
+    },
+    "2": {
+     "acc": 1,
+     "tokens": 605,
+     "unfinished": 0
+    },
+    "3": {
+     "acc": 1,
+     "tokens": 850,
+     "unfinished": 0
+    },
+    "4": {
+     "acc": 0.75,
+     "tokens": 1081,
+     "unfinished": 0
+    },
+    "5": {
+     "acc": 0.5,
+     "tokens": 1244,
+     "unfinished": 0.1
+    },
+    "6": {
+     "acc": 0.15,
+     "tokens": 1505,
+     "unfinished": 0.1
+    }
+   },
+   "overall": 0.733
+  },
+  "Qwen3-1.7B/direct": {
+   "by_depth": {
+    "1": {
+     "acc": 0.85,
+     "tokens": 2,
+     "unfinished": 0
+    },
+    "2": {
+     "acc": 0.3,
+     "tokens": 3,
+     "unfinished": 0
+    },
+    "3": {
+     "acc": 0,
+     "tokens": 3,
+     "unfinished": 0
+    },
+    "4": {
+     "acc": 0.05,
+     "tokens": 3,
+     "unfinished": 0
+    },
+    "5": {
+     "acc": 0,
+     "tokens": 4,
+     "unfinished": 0
+    },
+    "6": {
+     "acc": 0,
+     "tokens": 3,
+     "unfinished": 0
+    }
+   },
+   "overall": 0.2
+  },
+  "Qwen3-1.7B/reasoning": {
+   "by_depth": {
+    "1": {
+     "acc": 1,
+     "tokens": 767,
+     "unfinished": 0
+    },
+    "2": {
+     "acc": 1,
+     "tokens": 1085,
+     "unfinished": 0
+    },
+    "3": {
+     "acc": 0.9,
+     "tokens": 1281,
+     "unfinished": 0
+    },
+    "4": {
+     "acc": 1,
+     "tokens": 1359,
+     "unfinished": 0
+    },
+    "5": {
+     "acc": 0.75,
+     "tokens": 1975,
+     "unfinished": 0.2
+    },
+    "6": {
+     "acc": 0.25,
+     "tokens": 2348,
+     "unfinished": 0.35
+    }
+   },
+   "overall": 0.817
+  }
+ },
+ "examples": {
+  "Qwen3-0.6B/direct": {
+   "expr": "g(h(f(f(7))))",
+   "answer": 36,
+   "steps": [
+    "f(7) = 14",
+    "f(14) = 21",
+    "h(21) = 18",
+    "g(18) = 36"
+   ],
+   "output": "Answer: 14"
+  },
+  "Qwen3-1.7B/direct": {
+   "expr": "g(h(f(f(7))))",
+   "answer": 36,
+   "steps": [
+    "f(7) = 14",
+    "f(14) = 21",
+    "h(21) = 18",
+    "g(18) = 36"
+   ],
+   "output": "Answer: 28"
+  },
+  "Qwen3-0.6B/reasoning": {
+   "expr": "g(h(f(f(7))))",
+   "answer": 36,
+   "steps": [
+    "f(7) = 14",
+    "f(14) = 21",
+    "h(21) = 18",
+    "g(18) = 36"
+   ],
+   "output": "... So my initial mistake was thinking that h(f(f(7))) was 11, which was wrong. I must have confused the order of operations. Therefore, the correct answer is 36."
+  },
+  "Qwen3-1.7B/reasoning": {
+   "expr": "g(h(f(f(7))))",
+   "answer": 36,
+   "steps": [
+    "f(7) = 14",
+    "f(14) = 21",
+    "h(21) = 18",
+    "g(18) = 36"
+   ],
+   "output": "... Step 4: Compute g(h(f(f(7)))). Given g(x) = 2x. Substitute x = 18: g(18) = 2 x 18 = 36. Final Answer: \\boxed{36}"
+  }
+ },
+ "config": {
+  "models": [
+   "Qwen/Qwen3-0.6B",
+   "Qwen/Qwen3-1.7B"
+  ],
+  "depths": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "n_per_depth": 20,
+  "max_think_tokens": 2560,
+  "note": "Numbers transcribed from the Kaggle interactive run (Dec 4 2026); raw generations stay in the Kaggle session outputs."
+ }
+}
